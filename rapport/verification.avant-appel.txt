@@ -1,0 +1,56 @@
+ven. 27 nov. 2026 04:01:48 GMT
+=== 1 KAMAILIO ===
+version: kamailio 6.1.6 (x86_64/linux) 3aec6a
+11
+=== 2 DNS ===
+pcscf: 192.168.87.129
+icscf: 192.168.87.129
+scscf: 192.168.87.129
+hss: 192.168.87.129
+0 0 4060 icscf.ims.mnc001.mcc001.3gppnetwork.org.
+=== 3 BASES ===
+icscf
+pcscf
+scscf
+id	name	s_cscf_uri
+1	S-CSCF du TP	sip:scscf.ims.mnc001.mcc001.3gppnetwork.org:6060
+1
+1
+=== 4 PYHSS ===
+192.168.87.129:3868
+0.0.0.0:8080
+API http 200
+=== 5 CONFIGS ===
+icscf : code 0
+scscf : code 0
+pcscf : code 0
+=== 6 OPTIONS PCSCF (attendu 4) ===
+4
+=== 7 SERVICES ===
+active
+active
+active
+192.168.87.129:4060
+192.168.87.129:5060
+192.168.87.129:6060
+sessions Diameter: 2
+=== 8 RTPENGINE ===
+127.0.0.1:2223
+=== 9 ABONNES ===
+001010000010001
+001010000010002
+=== 10 TEST SIPP ===
+SIP/2.0 100 Trying
+SIP/2.0 401 Unauthorized - Challenging the UE
+algorithm=AKAv1-MD5
+=== 11 CAPTURE ===
+   11 11.148968689 192.168.87.129 → 192.168.87.129 SIP 638 Request: REGISTER sip:ims.mnc001.mcc001.3gppnetwork.org  (1 binding) | 
+   13 11.164052028 192.168.87.129 → 192.168.87.129 SIP 914 Request: REGISTER sip:ims.mnc001.mcc001.3gppnetwork.org  (1 binding) | 
+   15 11.164723913 192.168.87.129 → 192.168.87.129 DIAMETER 504 cmd=User-Authorization Request(300) flags=RP-- appl=3GPP Cx(16777216) h2h=2ff85320 e2e=96fdea68 | 
+   17 11.251899124 192.168.87.129 → 192.168.87.129 DIAMETER 376 cmd=User-Authorization Answer(300) flags=-P-- appl=3GPP Cx(16777216) h2h=2ff85320 e2e=96fdea68 | 
+   19 11.252770942 192.168.87.129 → 192.168.87.129 SIP 1017 Request: REGISTER sip:scscf.ims.mnc001.mcc001.3gppnetwork.org:6060  (1 binding) | 
+   20 11.253847954 192.168.87.129 → 192.168.87.129 DIAMETER 564 cmd=Multimedia-Auth Request(303) flags=RP-- appl=3GPP Cx(16777216) h2h=53639d21 e2e=96fb8369 | 
+   22 11.378054477 192.168.87.129 → 192.168.87.129 DIAMETER 616 cmd=Multimedia-Auth Answer(303) flags=-P-- appl=3GPP Cx(16777216) h2h=53639d21 e2e=96fb8369 | 
+   24 11.378622566 192.168.87.129 → 192.168.87.129 SIP 909 Status: 401 Unauthorized - Challenging the UE | 
+   25 11.378845062 192.168.87.129 → 192.168.87.129 SIP 817 Status: 401 Unauthorized - Challenging the UE | 
+   26 11.379103541 192.168.87.129 → 192.168.87.129 SIP 730 Status: 401 Unauthorized - Challenging the UE | 

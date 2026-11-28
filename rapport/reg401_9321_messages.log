@@ -1,0 +1,44 @@
+----------------------------------------------- 2026-11-27 03:47:39.638742
+UDP message sent (594 bytes):
+
+REGISTER sip:ims.mnc001.mcc001.3gppnetwork.org SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129:5090;branch=z9hG4bK-9321-1-0
+Max-Forwards: 70
+From: <sip:001010000010001@ims.mnc001.mcc001.3gppnetwork.org>;tag=1
+To: <sip:001010000010001@ims.mnc001.mcc001.3gppnetwork.org>
+Call-ID: 1-9321@192.168.87.129
+CSeq: 1 REGISTER
+Contact: <sip:001010000010001@192.168.87.129:5090>
+Authorization: Digest username="001010000010001@ims.mnc001.mcc001.3gppnetwork.org",realm="ims.mnc001.mcc001.3gppnetwork.org",nonce="",uri="sip:ims.mnc001.mcc001.3gppnetwork.org",response=""
+Expires: 600
+Content-Length: 0
+
+
+----------------------------------------------- 2026-11-27 03:47:39.640709
+UDP message received [314] bytes :
+
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 192.168.87.129:5090;branch=z9hG4bK-9321-1-0
+From: <sip:001010000010001@ims.mnc001.mcc001.3gppnetwork.org>;tag=1
+To: <sip:001010000010001@ims.mnc001.mcc001.3gppnetwork.org>
+Call-ID: 1-9321@192.168.87.129
+CSeq: 1 REGISTER
+Server: TelcoSuite Proxy-CSCF
+Content-Length: 0
+
+
+----------------------------------------------- 2026-11-27 03:47:39.795616
+UDP message received [686] bytes :
+
+SIP/2.0 401 Unauthorized - Challenging the UE
+Via: SIP/2.0/UDP 192.168.87.129:5090;rport=5090;branch=z9hG4bK-9321-1-0
+From: <sip:001010000010001@ims.mnc001.mcc001.3gppnetwork.org>;tag=1
+To: <sip:001010000010001@ims.mnc001.mcc001.3gppnetwork.org>;tag=bfda418c555e152ed2a8fd0196de0edb-d0c06160
+Call-ID: 1-9321@192.168.87.129
+CSeq: 1 REGISTER
+WWW-Authenticate: Digest realm="ims.mnc001.mcc001.3gppnetwork.org", nonce="5pRezF2tyNfhcR3SroBR2CdHF0H37IAAML1eP75aCpo=", algorithm=AKAv1-MD5, ck="3336a4875d7aeca78428381dd685473b", ik="eeca3964eb9c3037ac8b7d50ab118e7b", qop="auth"
+Path: <sip:term@pcscf.ims.mnc001.mcc001.3gppnetwork.org;lr>
+Server: Kamailio S-CSCF
+Content-Length: 0
+
+

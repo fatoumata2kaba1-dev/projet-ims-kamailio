@@ -1,0 +1,89 @@
+----------------------------------------------- 2026-11-27 19:58:54.427559
+UDP message sent (606 bytes):
+
+INVITE sip:10002@ims.mnc001.mcc001.3gppnetwork.org SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129:5090;branch=z9hG4bK-14172-1-0
+From: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>;tag=14172a1
+To: <sip:10002@ims.mnc001.mcc001.3gppnetwork.org>
+Call-ID: 1-14172@192.168.87.129
+CSeq: 1 INVITE
+Contact: <sip:001010000010001@192.168.87.129:5090>
+P-Preferred-Identity: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>
+Max-Forwards: 70
+Content-Type: application/sdp
+Content-Length:   123
+
+v=0
+o=alice 1 1 IN IP4 192.168.87.129
+s=-
+c=IN IP4 192.168.87.129
+t=0 0
+m=audio 6002 RTP/AVP 0
+a=rtpmap:0 PCMU/8000
+
+----------------------------------------------- 2026-11-27 19:58:54.428514
+UDP message received [300] bytes :
+
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 192.168.87.129:5090;branch=z9hG4bK-14172-1-0
+From: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>;tag=14172a1
+To: <sip:10002@ims.mnc001.mcc001.3gppnetwork.org>
+Call-ID: 1-14172@192.168.87.129
+CSeq: 1 INVITE
+Server: TelcoSuite Proxy-CSCF
+Content-Length: 0
+
+
+----------------------------------------------- 2026-11-27 19:58:54.588981
+UDP message received [612] bytes :
+
+SIP/2.0 180 Ringing
+Via: SIP/2.0/UDP 192.168.87.129:5090;rport=5090;branch=z9hG4bK-14172-1-0
+Record-Route: <sip:mt@192.168.87.129;lr=on;ftag=14172a1;rm=7;did=5aa.e5>, <sip:mt@192.168.87.129:6060;lr=on;ftag=14172a1;did=5aa.f0d1>, <sip:mo@192.168.87.129:6060;lr=on;ftag=14172a1;did=5aa.e0d1>, <sip:mo@192.168.87.129;lr=on;ftag=14172a1;rm=8;did=5aa.d5>
+From: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>;tag=14172a1
+To: <sip:10002@ims.mnc001.mcc001.3gppnetwork.org>;tag=bob1
+Call-ID: 1-14172@192.168.87.129
+CSeq: 1 INVITE
+Contact: <sip:192.168.87.129:5091;alias=192.168.87.129~5091~1>
+Content-Length: 0
+
+
+----------------------------------------------- 2026-11-27 19:58:56.617396
+UDP message received [816] bytes :
+
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.87.129:5090;rport=5090;branch=z9hG4bK-14172-1-0
+Record-Route: <sip:mt@192.168.87.129;lr=on;ftag=14172a1;rm=7;did=5aa.e5>, <sip:mt@192.168.87.129:6060;lr=on;ftag=14172a1;did=5aa.f0d1>, <sip:mo@192.168.87.129:6060;lr=on;ftag=14172a1;did=5aa.e0d1>, <sip:mo@192.168.87.129;lr=on;ftag=14172a1;rm=8;did=5aa.d5>
+From: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>;tag=14172a1
+To: <sip:10002@ims.mnc001.mcc001.3gppnetwork.org>;tag=bob1
+Call-ID: 1-14172@192.168.87.129
+CSeq: 1 INVITE
+Contact: <sip:192.168.87.129:5091;alias=192.168.87.129~5091~1>
+Content-Type: application/sdp
+Content-Length:   174
+
+v=0
+o=bob 1 1 IN IP4 192.168.87.129
+s=-
+c=IN IP4 192.168.87.129
+t=0 0
+a=rtpengine:c681cba6c934
+m=audio 38400 RTP/AVP 0
+a=rtpmap:0 PCMU/8000
+a=sendrecv
+a=rtcp:38401
+
+----------------------------------------------- 2026-11-27 19:58:56.617570
+UDP message sent (589 bytes):
+
+ACK sip:192.168.87.129:5091;alias=192.168.87.129~5091~1 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129:5090;branch=z9hG4bK-14172-1-5
+From: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>;tag=14172a1
+To: <sip:10002@ims.mnc001.mcc001.3gppnetwork.org>;tag=bob1
+Call-ID: 1-14172@192.168.87.129
+CSeq: 1 ACK
+Route: <sip:mo@192.168.87.129;lr=on;ftag=14172a1;rm=8;did=5aa.d5>, <sip:mo@192.168.87.129:6060;lr=on;ftag=14172a1;did=5aa.e0d1>, <sip:mt@192.168.87.129:6060;lr=on;ftag=14172a1;did=5aa.f0d1>, <sip:mt@192.168.87.129;lr=on;ftag=14172a1;rm=7;did=5aa.e5>
+Max-Forwards: 70
+Content-Length: 0
+
+

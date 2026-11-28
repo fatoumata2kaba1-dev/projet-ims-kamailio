@@ -1,0 +1,10 @@
+TP IMS Kamailio - resultat
+Appel 10001 -> 10002 : INVITE, 100, 180, 200 OK, ACK, BYE, 200 via P-CSCF, I-CSCF, S-CSCF.
+Enregistrement : 401 AKAv1-MD5 puis 200 OK pour Alice (IMSI 001010000010001) et Bob (IMSI 001010000010002).
+
+Modifications faites pour que ca fonctionne :
+1. default_ifc.xml : retrait des InitialFilterCriteria vers applicationserver/smsc (inexistants) - cause du 478.
+2. P-CSCF kamailio.cfg : udp_mtu_try_proto = UDP au lieu de TCP - cause du 477.
+3. Cles : Ki=ImsLabKey2026abc, OP=ImsLabOP2026abcd, AMF=AB (16 caracteres ASCII pour SIPp), mises dans PyHSS (auc 1 et 2).
+
+Outil de test : SIPp 3.7.7 (IMS-AKA).

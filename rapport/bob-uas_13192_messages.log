@@ -1,0 +1,756 @@
+----------------------------------------------- 2026-11-27 19:30:07.835519
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKef6b.0854a431000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-c4defef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0811-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Unexpected UDP message received:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKef6b.0854a431000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-c4defef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0811-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:30:08.300429
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKef6b.0854a431000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-c4defef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0811-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0811-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKef6b.0854a431000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-c4defef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0811-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:30:09.296593
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKef6b.0854a431000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-c4defef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0811-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0811-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKef6b.0854a431000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-c4defef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0811-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:31:07.841660
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKcf6b.d925bc56000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-7e7bfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0813-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Unexpected UDP message received:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKcf6b.d925bc56000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-7e7bfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0813-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:31:08.303647
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKcf6b.d925bc56000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-7e7bfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0813-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0813-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKcf6b.d925bc56000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-7e7bfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0813-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:31:09.307291
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKcf6b.d925bc56000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-7e7bfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0813-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0813-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKcf6b.d925bc56000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-7e7bfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0813-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:32:07.843535
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKaf6b.f8490ed3000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-a185fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0815-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Unexpected UDP message received:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKaf6b.f8490ed3000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-a185fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0815-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:32:08.295436
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKaf6b.f8490ed3000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-a185fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0815-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0815-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKaf6b.f8490ed3000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-a185fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0815-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:32:09.305504
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKaf6b.f8490ed3000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-a185fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0815-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0815-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKaf6b.f8490ed3000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-a185fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0815-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:33:07.847537
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK8f6b.dcbb4d02000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1b20fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0817-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Unexpected UDP message received:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK8f6b.dcbb4d02000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1b20fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0817-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:33:08.301994
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK8f6b.dcbb4d02000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1b20fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0817-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0817-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK8f6b.dcbb4d02000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1b20fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0817-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:33:09.308258
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK8f6b.dcbb4d02000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1b20fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0817-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0817-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK8f6b.dcbb4d02000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1b20fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0817-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:34:07.861633
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK507b.acc7ec15000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1ff8fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0819-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Unexpected UDP message received:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK507b.acc7ec15000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1ff8fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0819-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:34:08.307983
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK507b.acc7ec15000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1ff8fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0819-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0819-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK507b.acc7ec15000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1ff8fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0819-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:34:09.305569
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK507b.acc7ec15000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1ff8fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0819-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0819-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK507b.acc7ec15000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-1ff8fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0819-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:35:07.877666
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK537b.a4977422000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-b16dfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081b-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Unexpected UDP message received:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK537b.a4977422000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-b16dfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081b-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:35:08.357213
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK537b.a4977422000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-b16dfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081b-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf081b-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK537b.a4977422000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-b16dfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081b-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:35:09.359549
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK537b.a4977422000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-b16dfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081b-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf081b-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK537b.a4977422000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-b16dfef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081b-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:36:07.878862
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKf27b.30c18174000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-6e93fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081d-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Unexpected UDP message received:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKf27b.30c18174000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-6e93fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081d-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:36:08.371606
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKf27b.30c18174000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-6e93fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081d-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf081d-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKf27b.30c18174000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-6e93fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081d-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:36:09.392906
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKf27b.30c18174000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-6e93fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081d-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf081d-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKf27b.30c18174000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-6e93fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081d-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:37:07.886532
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK137b.7fcdcb34000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-d436fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081f-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Unexpected UDP message received:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK137b.7fcdcb34000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-d436fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081f-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:37:08.387060
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK137b.7fcdcb34000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-d436fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081f-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf081f-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK137b.7fcdcb34000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-d436fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081f-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:37:09.364273
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK137b.7fcdcb34000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-d436fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081f-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf081f-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bK137b.7fcdcb34000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-d436fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf081f-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:38:07.886408
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKd54b.9271e3b2000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-60f7fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0821-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Unexpected UDP message received:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKd54b.9271e3b2000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-60f7fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0821-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:38:08.365624
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKd54b.9271e3b2000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-60f7fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0821-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0821-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKd54b.9271e3b2000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-60f7fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0821-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+----------------------------------------------- 2026-11-27 19:38:09.359156
+UDP message received [435] bytes :
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKd54b.9271e3b2000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-60f7fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0821-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+
+-----------------------------------------------
+Dead call 4baf09416cbf0821-10641@192.168.87.129 received a UDP message:
+
+OPTIONS sip:001010000010002@192.168.87.129:5091 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129;branch=z9hG4bKd54b.9271e3b2000000000000000000000000.0
+To: <sip:001010000010002@192.168.87.129:5091>
+From: <sip:pcscf.ims.mnc001.mcc001.3gppnetwork.org:5060>;tag=52f6ff30681f9d17b12fbb558fc19270-60f7fef2
+CSeq: 10 OPTIONS
+Call-ID: 4baf09416cbf0821-10641@192.168.87.129
+Max-Forwards: 70
+Content-Length: 0
+User-Agent: TelcoSuite Proxy-CSCF
+
+

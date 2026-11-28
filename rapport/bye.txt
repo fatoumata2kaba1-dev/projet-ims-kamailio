@@ -1,0 +1,11 @@
+BYE sip:192.168.87.129:5091;alias=192.168.87.129~5091~1 SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129:5090;branch=z9hG4bK-14299-1-7
+From: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>;tag=14299a1
+To: <sip:10002@ims.mnc001.mcc001.3gppnetwork.org>;tag=bob1
+Call-ID: 1-14299@192.168.87.129
+CSeq: 2 BYE
+Route: <sip:mo@192.168.87.129;lr=on;ftag=14299a1;rm=8;did=ded.8142>, <sip:mo@192.168.87.129:6060;lr=on;ftag=14299a1;did=ded.3f5>, <sip:mt@192.168.87.129:6060;lr=on;ftag=14299a1;did=ded.4f5>, <sip:mt@192.168.87.129;lr=on;ftag=14299a1;rm=7;did=ded.9142>
+Max-Forwards: 70
+Content-Length: 0
+
+

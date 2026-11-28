@@ -1,0 +1,77 @@
+----------------------------------------------- 2026-11-27 19:39:55.960367
+UDP message sent (606 bytes):
+
+INVITE sip:10002@ims.mnc001.mcc001.3gppnetwork.org SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129:5090;branch=z9hG4bK-13379-1-0
+From: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>;tag=13379a1
+To: <sip:10002@ims.mnc001.mcc001.3gppnetwork.org>
+Call-ID: 1-13379@192.168.87.129
+CSeq: 1 INVITE
+Contact: <sip:001010000010001@192.168.87.129:5090>
+P-Preferred-Identity: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>
+Max-Forwards: 70
+Content-Type: application/sdp
+Content-Length:   123
+
+v=0
+o=alice 1 1 IN IP4 192.168.87.129
+s=-
+c=IN IP4 192.168.87.129
+t=0 0
+m=audio 6002 RTP/AVP 0
+a=rtpmap:0 PCMU/8000
+
+----------------------------------------------- 2026-11-27 19:39:55.960556
+UDP message received [300] bytes :
+
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 192.168.87.129:5090;branch=z9hG4bK-13379-1-0
+From: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>;tag=13379a1
+To: <sip:10002@ims.mnc001.mcc001.3gppnetwork.org>
+Call-ID: 1-13379@192.168.87.129
+CSeq: 1 INVITE
+Server: TelcoSuite Proxy-CSCF
+Content-Length: 0
+
+
+----------------------------------------------- 2026-11-27 19:39:55.960641
+UDP message received [400] bytes :
+
+SIP/2.0 403 Forbidden - You must register first with a S-CSCF
+Via: SIP/2.0/UDP 192.168.87.129:5090;branch=z9hG4bK-13379-1-0;rport=5090
+From: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>;tag=13379a1
+To: <sip:10002@ims.mnc001.mcc001.3gppnetwork.org>;tag=63953fa35d66a5fbd28ac91311d6f0d0.79b85647
+Call-ID: 1-13379@192.168.87.129
+CSeq: 1 INVITE
+Server: TelcoSuite Proxy-CSCF
+Content-Length: 0
+
+
+-----------------------------------------------
+Unexpected UDP message received:
+
+SIP/2.0 403 Forbidden - You must register first with a S-CSCF
+Via: SIP/2.0/UDP 192.168.87.129:5090;branch=z9hG4bK-13379-1-0;rport=5090
+From: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>;tag=13379a1
+To: <sip:10002@ims.mnc001.mcc001.3gppnetwork.org>;tag=63953fa35d66a5fbd28ac91311d6f0d0.79b85647
+Call-ID: 1-13379@192.168.87.129
+CSeq: 1 INVITE
+Server: TelcoSuite Proxy-CSCF
+Content-Length: 0
+
+
+----------------------------------------------- 2026-11-27 19:39:55.960802
+UDP message sent (460 bytes):
+
+ACK sip:10002@ims.mnc001.mcc001.3gppnetwork.org SIP/2.0
+Via: SIP/2.0/UDP 192.168.87.129:5090;branch=z9hG4bK-13379-1-0;rport=5090
+From: <sip:10001@ims.mnc001.mcc001.3gppnetwork.org>;tag=13379a1
+To: <sip:10002@ims.mnc001.mcc001.3gppnetwork.org>;tag=63953fa35d66a5fbd28ac91311d6f0d0.79b85647
+Call-ID: 1-13379@192.168.87.129
+CSeq: 1 ACK
+Contact: <sip:sipp@192.168.87.129:5090;transport=UDP>
+Max-Forwards: 70
+Subject: Performance Test
+Content-Length: 0
+
+

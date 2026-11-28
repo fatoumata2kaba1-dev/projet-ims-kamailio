@@ -1,0 +1,11 @@
+######## 1. ENREGISTREMENT : capture SIP et Diameter ########
+   11 11.148968689 192.168.87.129 → 192.168.87.129 SIP 638 Request: REGISTER sip:ims.mnc001.mcc001.3gppnetwork.org  (1 binding) | 
+   13 11.164052028 192.168.87.129 → 192.168.87.129 SIP 914 Request: REGISTER sip:ims.mnc001.mcc001.3gppnetwork.org  (1 binding) | 
+   15 11.164723913 192.168.87.129 → 192.168.87.129 DIAMETER 504 cmd=User-Authorization Request(300) flags=RP-- appl=3GPP Cx(16777216) h2h=2ff85320 e2e=96fdea68 | 
+   17 11.251899124 192.168.87.129 → 192.168.87.129 DIAMETER 376 cmd=User-Authorization Answer(300) flags=-P-- appl=3GPP Cx(16777216) h2h=2ff85320 e2e=96fdea68 | 
+   19 11.252770942 192.168.87.129 → 192.168.87.129 SIP 1017 Request: REGISTER sip:scscf.ims.mnc001.mcc001.3gppnetwork.org:6060  (1 binding) | 
+   20 11.253847954 192.168.87.129 → 192.168.87.129 DIAMETER 564 cmd=Multimedia-Auth Request(303) flags=RP-- appl=3GPP Cx(16777216) h2h=53639d21 e2e=96fb8369 | 
+   22 11.378054477 192.168.87.129 → 192.168.87.129 DIAMETER 616 cmd=Multimedia-Auth Answer(303) flags=-P-- appl=3GPP Cx(16777216) h2h=53639d21 e2e=96fb8369 | 
+   24 11.378622566 192.168.87.129 → 192.168.87.129 SIP 909 Status: 401 Unauthorized - Challenging the UE | 
+   25 11.378845062 192.168.87.129 → 192.168.87.129 SIP 817 Status: 401 Unauthorized - Challenging the UE | 
+   26 11.379103541 192.168.87.129 → 192.168.87.129 SIP 730 Status: 401 Unauthorized - Challenging the UE | 
